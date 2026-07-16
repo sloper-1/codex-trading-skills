@@ -1,0 +1,4 @@
+interface:
+  display_name: "Trading Backtest Validator"
+  short_description: "Validate trading backtests with fail-closed controls"
+  default_prompt: "Use $validate-trading-backtest to validate this trading strategy backtest before promotion."
